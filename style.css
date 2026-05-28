@@ -1,0 +1,111 @@
+:root {
+  --border: #cfcfcf;
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --text: #100e0e;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 16px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+h1,
+h2 {
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 14px;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  font: inherit;
+}
+
+
+input,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px;
+  background: #fff;
+}
+
+button {
+  margin-top: 8px;
+  border: 1px solid #b9b9b9;
+  border-radius: 6px;
+  background: #f2f2f2;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e9e9e9;
+}
+
+.block {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.hint {
+  margin: 4px 0 8px;
+  font-size: 12px;
+  color: #5a5a5a;
+}
+
+.panel-response {
+  display: flex;
+  flex-direction: column;
+}
+
+#response {
+  flex: 1;
+  min-height: 650px;
+  resize: vertical;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  #response {
+    min-height: 360px;
+  }
+}

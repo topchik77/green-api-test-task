@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREEN-API Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="panel panel-form">
+      <h1>GREEN-API Tester</h1>
+
+      <label for="idInstance">idInstance</label>
+      <input id="idInstance" type="text" autocomplete="off" placeholder="Например: 7107635303">
+
+      <label for="apiTokenInstance">ApiTokenInstance</label>
+      <input id="apiTokenInstance" type="password" autocomplete="off" placeholder="Введите ApiTokenInstance">
+
+      <div class="block">
+        <button id="getSettingsBtn" type="button">getSettings</button>
+        <button id="getStateInstanceBtn" type="button">getStateInstance</button>
+      </div>
+
+      <div class="block">
+        <h2>sendMessage</h2>
+        <label for="chatIdMessage">chatId</label>
+        <input id="chatIdMessage" type="text" autocomplete="off" placeholder="77771234567@c.us">
+        <p class="hint">Example: 77771234567@c.us</p>
+
+        <label for="message">message</label>
+        <textarea id="message" rows="4" placeholder="Введите текст сообщения"></textarea>
+
+        <button id="sendMessageBtn" type="button">sendMessage</button>
+      </div>
+
+      <div class="block">
+        <h2>sendFileByUrl</h2>
+        <label for="chatIdFile">chatId</label>
+        <input id="chatIdFile" type="text" autocomplete="off" placeholder="77771234567@c.us">
+        <p class="hint">Example: 77771234567@c.us</p>
+
+        <label for="fileUrl">fileUrl</label>
+        <input id="fileUrl" type="url" autocomplete="off" placeholder="https://example.com/file.jpg">
+
+        <button id="sendFileByUrlBtn" type="button">sendFileByUrl</button>
+      </div>
+    </section>
+
+    <section class="panel panel-response">
+      <h2>Ответ</h2>
+      <textarea id="response" readonly></textarea>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
